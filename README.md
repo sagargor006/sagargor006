@@ -73,12 +73,15 @@
 -- ### 📈 GitHub Stats
 ![Sagar's GitHub stats](https://github-readme-stats.vercel.app/api?username=sagargor006&show_icons=true&count_private=true&theme=radical) -->
 
+## 📊 GitHub Stats
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sagargor006\&layout=compact\&theme=radical)
 ---
 
 ### 🎸 Hobbies
 When I’m not writing code, you'll probably find me:
 - 📚 wandering through a library, lost in a book  
-- 🎸 playing guitar somewhere quiet  
+- 🎸 playing guitar at quiet places where no one interrupts the silence  
 - 🏋️‍♂️ hitting reps at the gym  
 
 ### 📫 Connect
